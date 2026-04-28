@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TRINXA — Streetwear &amp; Tattoo Apparel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+  <!-- ANNOUNCEMENT BAR -->
+<div class="announce">
+  <div class="announce-track">
+    <span>◆ FRETE GRÁTIS PARA TODO BRASIL ACIMA DE R$ 800 ◆</span>
+    <span>NOVA COLEÇÃO — RITUAL VOL.III DISPONÍVEL</span>
+    <span>◆ PARCELE EM ATÉ 6X SEM JUROS ◆</span>
+    <span>FEITO À MÃO EM SÃO PAULO ◆ FUCK MUSIC ◆</span>
+    <span>◆ FRETE GRÁTIS PARA TODO BRASIL ACIMA DE R$ 800 ◆</span>
+    <span>NOVA COLEÇÃO — RITUAL VOL.III DISPONÍVEL</span>
+    <span>◆ PARCELE EM ATÉ 6X SEM JUROS ◆</span>
+    <span>FEITO À MÃO EM SÃO PAULO ◆ FUCK MUSIC ◆</span>
+  </div>
+</div>
+
+  <!-- NAVBAR -->
+<nav class="nav">
+  <div class="nav-left">
+    <a href="#shop" class="nav-link active" data-route="shop">Shop</a>
+    <a href="#archive" class="nav-link" data-route="archive">Archive</a>
+    <a href="#lookbook" class="nav-link" data-route="lookbook">Lookbook</a>
+  </div>
+  <a href="/" class="nav-logo">
+    Trinxa
+    <small>EST · MMXXIII</small>
+  </a>
+  <div class="nav-right">
+    <button class="nav-search" id="searchBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span>Buscar</span>
+    </button>
+    <button class="nav-icon" id="loginBtn" aria-label="Conta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+    </button>
+    <button class="nav-icon theme-btn" id="themeBtn" aria-label="Tema">
+      <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <button class="nav-icon cart-btn" id="cartBtn" aria-label="Carrinho">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7h14l-1.5 12.5a2 2 0 0 1-2 1.5h-9a2 2 0 0 1-2-1.5L3 7h2z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+      <span class="cart-count" id="cartCount">2</span>
+    </button>
+  </div>
+</nav>
+
+  <!-- HERO CAROUSEL -->
+<section class="hero" id="hero">
+  <div class="hero-track" id="heroTrack"></div>
+  <button class="hero-arrow prev" id="heroPrev" aria-label="Anterior">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M15 6l-6 6 6 6"/></svg>
+  </button>
+  <button class="hero-arrow next" id="heroNext" aria-label="Próximo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M9 6l6 6-6 6"/></svg>
+  </button>
+  <div class="hero-dots" id="heroDots"></div>
+  <div class="hero-meta" id="heroMeta">01 / 04</div>
+</section>
+
+  <!-- PRODUCT CAROUSEL with FILTERS -->
+<section class="sec" id="shop">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title">Coleção Atual</h2>
+      <div class="sec-sub">Ritual Vol.III ⌁ Outono / Inverno 26</div>
+    </div>
+    <a href="#shop-all" class="sec-link">Ver tudo →</a>
+  </div>
+
+  <div class="chips" id="chips">
+    <button class="chip active" data-cat="all">Tudo</button>
+    <button class="chip" data-cat="moletom">Moletom</button>
+    <button class="chip" data-cat="camiseta">Camiseta</button>
+    <button class="chip" data-cat="jaqueta">Jaqueta</button>
+    <button class="chip" data-cat="calca">Calça</button>
+    <button class="chip" data-cat="bone">Boné</button>
+    <button class="chip" data-cat="acessorio">Acessório</button>
+  </div>
+
+  <div class="prod-carousel">
+    <button class="prod-arrow prev" id="prodPrev" aria-label="Anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <div class="prod-track" id="prodTrack"></div>
+    <button class="prod-arrow next" id="prodNext" aria-label="Próximo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <div class="prod-progress"><div class="prod-progress-bar" id="prodProgress"></div></div>
+  </div>
+</section>
+
+  <!-- COLLECTION BANNER -->
+<section class="banner">
+  <div class="banner-bg"></div>
+  <div class="banner-content">
+    <div class="banner-cap">Drop ⁄ 03 — abril 26</div>
+    <h2 class="banner-title">Fuck Music<br/>Ritual Vol.III</h2>
+    <p class="banner-text">Doze peças produzidas em série limitada. Caligrafia oriental encontrando blackletter ocidental sobre algodão pesado 320g/m². Cada peça numerada à mão.</p>
+    <a href="#" class="hero-cta">
+      <span>Explorar coleção</span>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+</section>
+
+  <!-- SPLIT BLOCK -->
+<div class="split">
+  <div onclick="goCategory('lookbook')">
+    <div class="split-img" style="background-image: url('assets/product-fck-music.png')"></div>
+    <div class="split-overlay"></div>
+    <div class="split-content">
+      <h3 class="split-title">Lookbook</h3>
+      <div class="split-sub">Ritual · Vol.III</div>
+    </div>
+  </div>
+  <div onclick="goCategory('archive')">
+    <div class="split-img" style="background-image: url('assets/product-tracksuit.png')"></div>
+    <div class="split-overlay"></div>
+    <div class="split-content">
+      <h3 class="split-title">Archive</h3>
+      <div class="split-sub">Drops anteriores</div>
+    </div>
+  </div>
+</div>
+
+  <!-- EDITORIAL -->
+<section class="editorial">
+  <p class="editorial-quote">"A pele guarda. O tecido carrega. Cada peça é um ritual em movimento."</p>
+  <div class="editorial-attr">— Manifesto Trinxa</div>
+</section>
+
+<!-- BIG MARQUEE -->
+<div class="big-marquee">
+  <div class="big-marquee-track">
+    <span>Trinxa</span><div class="sep"></div>
+    <span>Fuck Music</span><div class="sep"></div>
+    <span>Ritual</span><div class="sep"></div>
+    <span>Trinxa</span><div class="sep"></div>
+    <span>São Paulo</span><div class="sep"></div>
+    <span>Sangue &amp; Tinta</span><div class="sep"></div>
+    <span>Trinxa</span><div class="sep"></div>
+    <span>Fuck Music</span><div class="sep"></div>
+    <span>Ritual</span><div class="sep"></div>
+    <span>Trinxa</span><div class="sep"></div>
+    <span>São Paulo</span><div class="sep"></div>
+    <span>Sangue &amp; Tinta</span><div class="sep"></div>
+  </div>
+</div>
+
+  <!-- FOOTER -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h3 class="foot-brand">Trinxa</h3>
+      <p class="foot-tag">Streetwear nascido da agulha. Roupas pesadas para pessoas marcadas. Feito à mão em São Paulo desde 2023.</p>
+      <form class="foot-newsletter" onsubmit="newsletter(event)">
+        <input type="email" placeholder="seu@email.com" required />
+        <button type="submit">Assinar →</button>
+      </form>
+    </div>
+    <div class="foot-col">
+      <h4>Loja</h4>
+      <ul>
+        <li><a href="#">Coleção atual</a></li>
+        <li><a href="#">Archive</a></li>
+        <li><a href="#">Lookbook</a></li>
+        <li><a href="#">Gift card</a></li>
+        <li><a href="#">Vale-presente</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Suporte</h4>
+      <ul>
+        <li><a href="#">Tabela de medidas</a></li>
+        <li><a href="#">Trocas e devoluções</a></li>
+        <li><a href="#">Frete &amp; entrega</a></li>
+        <li><a href="#">Cuidados com a peça</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Trinxa</h4>
+      <ul>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Estúdio</a></li>
+        <li><a href="#">Manifesto</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Social</h4>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">TikTok</a></li>
+        <li><a href="#">YouTube</a></li>
+        <li><a href="#">Spotify</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div>© 2026 Trinxa Apparel · CNPJ 00.000.000/0001-00</div>
+    <div>Termos · Privacidade · Cookies</div>
+  </div>
+</footer>
+
+  <!-- CART DRAWER -->
+<div class="drawer-veil" id="drawerVeil"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3 class="drawer-title">Carrinho</h3>
+    <button class="drawer-close" id="drawerClose">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot">
+    <div class="drawer-row"><span>Subtotal</span><span id="cartSubtotal">R$ 0</span></div>
+    <div class="drawer-row"><span>Frete</span><span style="opacity:.7">Calculado no checkout</span></div>
+    <div class="drawer-row total"><span>Total</span><span id="cartTotal">R$ 0</span></div>
+    <a href="#" class="btn-primary" onclick="event.preventDefault(); toast('Checkout em construção')">Finalizar compra →</a>
+  </div>
+</aside>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-head">
+    <div class="nav-logo">Trinxa</div>
+    <input class="search-input" id="searchInput" placeholder="O que você procura?" />
+    <button class="drawer-close" id="searchClose">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="search-body">
+    <div class="search-section">
+      <h4>Buscas populares</h4>
+      <div class="search-tags">
+        <a href="#" class="search-tag">Moletom Fuck Music</a>
+        <a href="#" class="search-tag">Tracksuit Vinho</a>
+        <a href="#" class="search-tag">Camiseta Pink Script</a>
+        <a href="#" class="search-tag">Boné Trinxa</a>
+        <a href="#" class="search-tag">Calça Cargo</a>
+        <a href="#" class="search-tag">Ritual Vol.III</a>
+      </div>
+    </div>
+    <div class="search-section">
+      <h4>Coleções</h4>
+      <div class="search-tags">
+        <a href="#" class="search-tag">Ritual Vol.III</a>
+        <a href="#" class="search-tag">Sangue &amp; Tinta</a>
+        <a href="#" class="search-tag">Fuck Music</a>
+        <a href="#" class="search-tag">Demônios Mansos</a>
+        <a href="#" class="search-tag">Archive 2024</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- AUTH MODAL -->
+<div class="auth-veil" id="authVeil">
+  <div class="auth-modal" onclick="event.stopPropagation()">
+    <div class="auth-tabs">
+      <button class="auth-tab active" data-tab="login">Entrar</button>
+      <button class="auth-tab" data-tab="signup">Criar conta</button>
+    </div>
+    <div id="authBody">
+      <h3>Bem-vindo</h3>
+      <p class="lead">Entre para acompanhar pedidos e acessar drops exclusivos.</p>
+      <form onsubmit="event.preventDefault(); closeAuth(); toast('Login simulado ✓')">
+        <div class="field">
+          <label>E-mail</label>
+          <input type="email" required placeholder="voce@email.com" />
+        </div>
+        <div class="field">
+          <label>Senha</label>
+          <input type="password" required placeholder="••••••••" />
+        </div>
+        <button type="submit" class="btn-primary">Entrar →</button>
+      </form>
+      <div class="auth-foot">
+        Esqueceu a senha? <a href="#">Recuperar acesso</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+
+  <script src="js/app.js"></script>
+</body>
+</html>

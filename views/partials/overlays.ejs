@@ -1,0 +1,82 @@
+<!-- CART DRAWER -->
+<div class="drawer-veil" id="drawerVeil"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3 class="drawer-title">Carrinho</h3>
+    <button class="drawer-close" id="drawerClose">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot">
+    <div class="drawer-row"><span>Subtotal</span><span id="cartSubtotal">R$ 0</span></div>
+    <div class="drawer-row"><span>Frete</span><span style="opacity:.7">Calculado no checkout</span></div>
+    <div class="drawer-row total"><span>Total</span><span id="cartTotal">R$ 0</span></div>
+    <a href="#" class="btn-primary" onclick="event.preventDefault(); toast('Checkout em construção')">Finalizar compra →</a>
+  </div>
+</aside>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-head">
+    <div class="nav-logo">Trinxa</div>
+    <input class="search-input" id="searchInput" placeholder="O que você procura?" />
+    <button class="drawer-close" id="searchClose">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="search-body">
+    <div class="search-section">
+      <h4>Buscas populares</h4>
+      <div class="search-tags">
+        <a href="#" class="search-tag">Moletom Fuck Music</a>
+        <a href="#" class="search-tag">Tracksuit Vinho</a>
+        <a href="#" class="search-tag">Camiseta Pink Script</a>
+        <a href="#" class="search-tag">Boné Trinxa</a>
+        <a href="#" class="search-tag">Calça Cargo</a>
+        <a href="#" class="search-tag">Ritual Vol.III</a>
+      </div>
+    </div>
+    <div class="search-section">
+      <h4>Coleções</h4>
+      <div class="search-tags">
+        <a href="#" class="search-tag">Ritual Vol.III</a>
+        <a href="#" class="search-tag">Sangue &amp; Tinta</a>
+        <a href="#" class="search-tag">Fuck Music</a>
+        <a href="#" class="search-tag">Demônios Mansos</a>
+        <a href="#" class="search-tag">Archive 2024</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- AUTH MODAL -->
+<div class="auth-veil" id="authVeil">
+  <div class="auth-modal" onclick="event.stopPropagation()">
+    <div class="auth-tabs">
+      <button class="auth-tab active" data-tab="login">Entrar</button>
+      <button class="auth-tab" data-tab="signup">Criar conta</button>
+    </div>
+    <div id="authBody">
+      <h3>Bem-vindo</h3>
+      <p class="lead">Entre para acompanhar pedidos e acessar drops exclusivos.</p>
+      <form onsubmit="event.preventDefault(); closeAuth(); toast('Login simulado ✓')">
+        <div class="field">
+          <label>E-mail</label>
+          <input type="email" required placeholder="voce@email.com" />
+        </div>
+        <div class="field">
+          <label>Senha</label>
+          <input type="password" required placeholder="••••••••" />
+        </div>
+        <button type="submit" class="btn-primary">Entrar →</button>
+      </form>
+      <div class="auth-foot">
+        Esqueceu a senha? <a href="#">Recuperar acesso</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
